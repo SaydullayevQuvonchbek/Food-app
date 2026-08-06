@@ -10,8 +10,8 @@ android {
         applicationId = "com.quvonchbek.foodgo"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0"
     }
 
     signingConfigs {
