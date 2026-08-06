@@ -1,4 +1,4 @@
-package com.example.foodgo.data
+package com.quvonchbek.foodgo.data
 
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow

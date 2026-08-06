@@ -1,6 +1,6 @@
-package com.example.foodgo.ui.main
+package com.quvonchbek.foodgo.ui.main
 
-import com.example.foodgo.data.DataRepository
+import com.quvonchbek.foodgo.data.DataRepository
 import junit.framework.TestCase.assertEquals
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first

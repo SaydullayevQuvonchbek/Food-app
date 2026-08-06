@@ -1,11 +1,11 @@
-package com.example.foodgo
+package com.quvonchbek.foodgo
 
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
-import com.example.foodgo.databinding.FragmentSplashBinding
+import com.quvonchbek.foodgo.databinding.FragmentSplashBinding
 import androidx.navigation.fragment.findNavController
 import kotlinx.coroutines.*
 

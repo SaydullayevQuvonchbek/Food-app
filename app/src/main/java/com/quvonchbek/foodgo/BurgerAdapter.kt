@@ -1,10 +1,10 @@
-package com.example.foodgo
+package com.quvonchbek.foodgo
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
-import com.example.foodgo.databinding.ItemBurgerBinding
+import com.quvonchbek.foodgo.databinding.ItemBurgerBinding
 
 class BurgerAdapter(
     private val burgers: List<Burger>,

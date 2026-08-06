@@ -4,10 +4,10 @@ plugins {
 }
 
 android {
-    namespace = "com.example.foodgo"
+    namespace = "com.quvonchbek.foodgo"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.example.foodgo"
+        applicationId = "com.quvonchbek.foodgo"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

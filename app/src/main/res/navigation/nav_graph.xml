@@ -7,7 +7,7 @@
 
     <fragment
         android:id="@+id/splashFragment"
-        android:name="com.example.foodgo.SplashFragment"
+        android:name="com.quvonchbek.foodgo.SplashFragment"
         android:label="SplashFragment"
         tools:layout="@layout/fragment_splash">
         <action
@@ -18,7 +18,7 @@
     </fragment>
     <fragment
         android:id="@+id/homeFragment"
-        android:name="com.example.foodgo.HomeFragment"
+        android:name="com.quvonchbek.foodgo.HomeFragment"
         android:label="HomeFragment"
         tools:layout="@layout/fragment_home">
         <action
@@ -27,22 +27,22 @@
     </fragment>
     <fragment
         android:id="@+id/detailsFragment"
-        android:name="com.example.foodgo.DetailsFragment"
+        android:name="com.quvonchbek.foodgo.DetailsFragment"
         android:label="DetailsFragment"
         tools:layout="@layout/fragment_details" />
     <fragment
         android:id="@+id/profileFragment"
-        android:name="com.example.foodgo.ProfileFragment"
+        android:name="com.quvonchbek.foodgo.ProfileFragment"
         android:label="ProfileFragment"
         tools:layout="@layout/fragment_profile" />
     <fragment
         android:id="@+id/chatFragment"
-        android:name="com.example.foodgo.ChatFragment"
+        android:name="com.quvonchbek.foodgo.ChatFragment"
         android:label="ChatFragment"
         tools:layout="@layout/fragment_chat" />
     <fragment
         android:id="@+id/favoriteFragment"
-        android:name="com.example.foodgo.FavoriteFragment"
+        android:name="com.quvonchbek.foodgo.FavoriteFragment"
         android:label="FavoriteFragment"
         tools:layout="@layout/fragment_favorite" />
 </navigation>

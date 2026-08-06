@@ -1,4 +1,4 @@
-package com.example.foodgo
+package com.quvonchbek.foodgo
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

@@ -1,4 +1,4 @@
-package com.example.foodgo
+package com.quvonchbek.foodgo
 
 import java.io.Serializable
 
