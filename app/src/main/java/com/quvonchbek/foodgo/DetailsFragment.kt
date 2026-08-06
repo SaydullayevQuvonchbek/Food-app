@@ -48,6 +48,10 @@ class DetailsFragment : Fragment() {
                 binding.tvQuantity.text = quantity.toString()
             }
         }
+        
+        binding.btnOrderNow.setOnClickListener {
+            findNavController().navigate(R.id.action_detailsFragment_to_customizeFragment)
+        }
     }
 
     override fun onDestroyView() {

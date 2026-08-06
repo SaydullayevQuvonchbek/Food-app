@@ -29,7 +29,25 @@
         android:id="@+id/detailsFragment"
         android:name="com.quvonchbek.foodgo.DetailsFragment"
         android:label="DetailsFragment"
-        tools:layout="@layout/fragment_details" />
+        tools:layout="@layout/fragment_details">
+        <action
+            android:id="@+id/action_detailsFragment_to_customizeFragment"
+            app:destination="@id/customizeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/customizeFragment"
+        android:name="com.quvonchbek.foodgo.CustomizeFragment"
+        android:label="CustomizeFragment"
+        tools:layout="@layout/fragment_customize">
+        <action
+            android:id="@+id/action_customizeFragment_to_checkoutFragment"
+            app:destination="@id/checkoutFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="com.quvonchbek.foodgo.CheckoutFragment"
+        android:label="CheckoutFragment"
+        tools:layout="@layout/fragment_checkout" />
     <fragment
         android:id="@+id/profileFragment"
         android:name="com.quvonchbek.foodgo.ProfileFragment"

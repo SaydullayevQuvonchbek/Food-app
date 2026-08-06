@@ -2,18 +2,22 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:id="@+id/homeFragment"
-        android:icon="@android:drawable/ic_menu_compass"
-        android:title="Home" />
+        android:icon="@drawable/ic_home"
+        android:title="" />
     <item
         android:id="@+id/profileFragment"
-        android:icon="@android:drawable/ic_menu_myplaces"
-        android:title="Profile" />
+        android:icon="@drawable/ic_profile"
+        android:title="" />
+    <item
+        android:id="@+id/placeholder"
+        android:title=""
+        android:enabled="false" />
     <item
         android:id="@+id/chatFragment"
-        android:icon="@android:drawable/ic_dialog_email"
-        android:title="Chat" />
+        android:icon="@drawable/ic_chat"
+        android:title="" />
     <item
         android:id="@+id/favoriteFragment"
-        android:icon="@android:drawable/ic_menu_preferences"
-        android:title="Favorite" />
+        android:icon="@drawable/ic_favorite"
+        android:title="" />
 </menu>
