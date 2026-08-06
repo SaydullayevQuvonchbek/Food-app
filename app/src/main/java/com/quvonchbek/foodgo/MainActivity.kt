@@ -18,6 +18,11 @@ class MainActivity : AppCompatActivity() {
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottom_nav)
         
         bottomNav.setupWithNavController(navController)
+        
+        val fabCart = findViewById<View>(R.id.fabCart)
+        fabCart.setOnClickListener {
+            navController.navigate(R.id.checkoutFragment)
+        }
 
         // Hide bottom nav on splash screen and other full-screen fragments
         navController.addOnDestinationChangedListener { _, destination, _ ->
