@@ -21,9 +21,9 @@
         android:layout_height="wrap_content"
         android:layout_gravity="bottom"
         app:backgroundTint="@color/colorPrimary"
-        app:fabCradleMargin="12dp"
-        app:fabCradleRoundedCornerRadius="24dp"
-        app:fabCradleVerticalOffset="8dp">
+        app:fabCradleMargin="8dp"
+        app:fabCradleRoundedCornerRadius="16dp"
+        app:fabCradleVerticalOffset="4dp">
 
         <com.google.android.material.bottomnavigation.BottomNavigationView
             android:id="@+id/bottom_nav"
@@ -34,7 +34,7 @@
             app:elevation="0dp"
             app:itemIconTint="@color/white"
             app:itemTextColor="@color/white"
-            app:itemIconSize="28dp"
+            app:itemIconSize="24dp"
             app:menu="@menu/bottom_nav_menu" />
     </com.google.android.material.bottomappbar.BottomAppBar>
 
@@ -46,8 +46,8 @@
         app:backgroundTint="@color/colorPrimary"
         app:tint="@color/white"
         app:srcCompat="@drawable/ic_add"
-        app:fabCustomSize="64dp"
-        app:maxImageSize="32dp"
+        app:fabCustomSize="56dp"
+        app:maxImageSize="28dp"
         android:contentDescription="Cart" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
